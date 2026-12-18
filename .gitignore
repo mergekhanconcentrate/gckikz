@@ -1,0 +1,17 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+std_read_only/
+mojo_docs.jsonl
+libs/src/mldsa-native/
+libs/src/mlkem-native/
+libs/*.so
+libs/*.a
+libs/*.dylib
+*.so
+*.a
+*.dylib
+build/
+.pixi/
+kgen.trace.*
+tests/.DS_Store
+.DS_Store
+/stdlib
